@@ -1,6 +1,6 @@
 import { FileText, type LucideIcon } from "lucide-react";
 import type { StaticImageData } from "next/image";
-import { Pill } from "@/components/ui/Pill";
+
 
 type Props = { title: string; subtitle?: string; badge?: string; badgeIcon?: LucideIcon; eyebrow?: string; image?: StaticImageData };
 
