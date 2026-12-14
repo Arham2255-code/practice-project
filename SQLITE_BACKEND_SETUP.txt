@@ -1,0 +1,37 @@
+AMINOMAXPRO - FIRST SQLITE BACKEND STEP
+
+This update connects ONLY the Contact form and Newsletter form to a local SQLite database.
+It does not implement product purchasing, checkout, payment processing, or order fulfillment.
+
+FILES
+- src/lib/db.ts                         SQLite connection and table setup
+- src/app/api/contact/route.ts          Contact form API
+- src/app/api/newsletter/route.ts       Newsletter API
+- src/components/contact/ContactForm.tsx Updated contact form
+- src/components/layout/NewsletterForm.tsx Updated newsletter form
+- package.json                          Adds better-sqlite3 dependencies
+- .gitignore                            Ignores local database files
+
+INSTALL
+1. Make a backup of your current project folder.
+2. Extract this ZIP into the ROOT of your existing practice-prject folder.
+3. If Windows asks, choose Replace files. Only the files listed above are included.
+4. Open VS Code terminal in the project root and run:
+
+   npm install
+
+5. Then run:
+
+   npm run dev
+
+6. Open the Contact page and submit a test message. Then test the newsletter form.
+7. A local database will be created automatically at:
+
+   data/aminomaxpro.db
+
+IMPORTANT
+- This is the first local SQLite backend slice, not the complete website backend.
+- It stores contact submissions and newsletter email addresses. It does NOT send emails.
+- Do not upload database files or secrets to GitHub.
+- A local SQLite file on Vercel's serverless filesystem is not persistent/reliable. Before deploying these database-backed features to Vercel, the client must approve a persistent SQLite-compatible hosting arrangement or another suitable database host. Do not claim these forms are production-ready on Vercel yet.
+- Keep the original project backup until the updated project has been tested.
